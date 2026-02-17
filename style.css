@@ -1,0 +1,45 @@
+body {
+  background: black;
+  color: #00ffcc;
+  text-align: center;
+  font-family: monospace;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+#video {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%) scaleX(-1);
+  width: 360px;
+  height: 270px;
+  background: black;
+  z-index: 1;
+}
+
+#canvas {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 360px;
+  height: 270px;
+  z-index: 2;
+  border: 2px solid #00ffcc;
+}
+
+#status {
+  position: absolute;
+  top: 370px;
+  width: 100%;
+}
+
+#timer {
+  position: absolute;
+  top: 395px;
+  width: 100%;
+  font-size: 20px;
+}
